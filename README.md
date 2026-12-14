@@ -3,9 +3,10 @@
 I love building and scaling foundational systems and software products at high-growth tech companies.
 
 Currently:
-- I'm an [AI product engineer](https://posthog.com/newsletter/agent-first-product-engineering) at [PostHog](https://posthog.com/), where I'm working on [software products that build themselves](https://posthog.com/teams/self-driving)
+- a founding engineer at [REDACTED] working on [STUFF] (will share more when I can!)
 
 So far in my career, I've been:
+* An [AI product engineer](https://posthog.com/newsletter/agent-first-product-engineering) at [PostHog](https://posthog.com/), where I worked on [software products that build themselves](https://posthog.com/teams/self-driving)
 * The tech lead for PostHog's [feature flag product](https://posthog.com/teams/feature-flags), where I [rewrote the flag evaluation engine in Rust](https://posthog.com/blog/even-faster-more-reliable-flags) and 10x'd (almost to the literal dollar) our product ARR.
 * A principal engineer at [BRINC](https://brincdrones.com/), where I founded the web app and cloud services engineering team and built the first version of [LiveOps](https://brincdrones.com/liveops/)
 * A founding engineer at [Cercle](https://www.cercle.ai/), where I built consumer apps on top of knowledge graphs for fertility data
